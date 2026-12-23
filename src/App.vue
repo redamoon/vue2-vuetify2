@@ -1,7 +1,7 @@
 <template>
   <v-app id="app">
     <v-container>
-      <v-btn color="primary" large>Vuetify 2 Button</v-btn>
+      <v-btn color="primary" size="large">Vuetify 3 Button</v-btn>
     </v-container>
   </v-app>
 </template>
