@@ -1,15 +1,12 @@
-// vite.config.js
-import vue from '@vitejs/plugin-vue2'
-import path from 'path'
+import { fileURLToPath, URL } from 'node:url'
+import vue from '@vitejs/plugin-vue'
+import { defineConfig } from 'vite'
 
-export default {
+export default defineConfig({
   plugins: [vue()],
   resolve: {
-    alias: [
-      {
-        find: /^@\/(.+)/,
-        replacement: path.resolve(__dirname, 'src') + '/$1'
-      }
-    ]
-  }
-}
+    alias: {
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
+    },
+  },
+})
